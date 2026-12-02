@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter&display=swap');
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Inter', sans-serif;
+  image-rendering: pixelated;
+  overflow: hidden;
+  background: #515151;
+}
+
+canvas {
+  display: block;
+  user-select: none;
+  touch-action: none;
+}
